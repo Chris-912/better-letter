@@ -1,0 +1,33 @@
+# Valentine's Day Website with Quiz - Requirements
+# This is a web-based project that runs in the browser
+# No Python/backend dependencies required
+
+# If you want to serve the website locally using Python:
+# python -m http.server 8000
+
+# Browser Requirements:
+# - Modern web browser (Chrome, Firefox, Safari, Edge)
+# - JavaScript enabled
+# - Web Audio API support (for speech synthesis and music)
+# - Local file access or HTTP server for full functionality
+
+# Features:
+# - HTML5, CSS3, JavaScript (No frameworks required)
+# - Modern animations and effects
+# - Text-to-Speech (TTS) for letter reading
+# - Background music support
+# - Interactive quiz with 10 relationship questions
+# - Special unlock mechanism (90%+ correct to unlock letter)
+
+# Optional: For development with a local server
+# pip install http-server  # If using Node.js
+# OR
+# python3 -m http.server 8000  # Built-in Python server
+
+# All assets are included:
+# - config.js - Configuration file
+# - theme.js - Theme customization
+# - script.js - Main JavaScript logic
+# - styles.css - Styling and animations
+# - index.html - Main HTML file
+# - music1/ - Music and sound files folder
